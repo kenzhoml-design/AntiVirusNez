@@ -1,0 +1,12 @@
+{
+  "name": "linksentry-url-scanner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website pemeriksa keamanan URL menggunakan VirusTotal API v3",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
